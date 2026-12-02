@@ -51,3 +51,5 @@ python3 tools/tarjeta_regalo.py --redimir RA-15-XXXX-XXXX            # al usarla
 python3 tools/tarjeta_regalo.py --estado                             # lista de tarjetas
 ```
 Las tarjetas y el registro CSV quedan en Drive (`Emprendimiento Mama/Tarjetas regalo/`), nunca en el repo.
+
+- **Carátulas para cajas**: `python3 tools/etiquetas_cajas.py --lado 45` genera `etiquetas/etiquetas-cajas.pdf` (hoja carta, cuadros de 4,5 cm con marcas de corte).
